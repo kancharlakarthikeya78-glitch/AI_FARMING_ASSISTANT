@@ -1,0 +1,29 @@
+# AI Farming Assistant - Requirements
+# Install with: pip install -r requirements.txt
+
+# -- Backend --
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
+python-multipart==0.0.9
+requests==2.32.3
+
+# -- Data --
+pandas==2.2.2
+
+# -- AI Chatbot (NEW package — replaces google-generativeai) --
+google-genai
+
+# -- Language & Voice --
+deep-translator==1.11.4
+gTTS==2.5.1
+SpeechRecognition==3.10.4
+
+# -- Frontend --
+streamlit==1.35.0
+
+# -- Microphone support --
+# Windows:  pip install pyaudio
+# Linux:    sudo apt-get install portaudio19-dev && pip install pyaudio
+# Mac:      brew install portaudio && pip install pyaudio
+pyaudio==0.2.14
