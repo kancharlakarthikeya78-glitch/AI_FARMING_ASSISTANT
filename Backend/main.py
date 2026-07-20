@@ -16,7 +16,7 @@ import io
 # ─── Gemini API Setup ─────────────────────────────────────────────────────────
 # Get FREE API key from: https://aistudio.google.com/app/apikey
 # Paste your key below
-GEMINI_API_KEY = "AIzaSyA1A77jqPvE4ZbQxMRCQJKrlHAEyeupZk"
+GEMINI_API_KEY = "AIzaSyA1A77j-qPvE4ZbQxMRCQJKrlHAEyeupZk"
 gemini_client = genai.Client(api_key=GEMINI_API_KEY)
 
 app = FastAPI(title="AI Farming Assistant")
@@ -329,7 +329,7 @@ def get_weather_data(city: str) -> dict:
 # ─── Gemini Chatbot ───────────────────────────────────────────────────────────
 
 def ask_gemini(message: str, chat_history: list) -> str:
-    if GEMINI_API_KEY == "AIzaSyA1A77jqPvE4ZbQxMRCQJKrlHAEyeupZk":
+    if GEMINI_API_KEY == "AIzaSyA1A77j-qPvE4ZbQxMRCQJKrlHAEyeupZk":
         return (
             "Gemini API key not set. "
             "Please get a free key from https://aistudio.google.com/app/apikey "

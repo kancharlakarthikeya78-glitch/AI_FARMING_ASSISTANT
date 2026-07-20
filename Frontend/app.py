@@ -450,6 +450,7 @@ elif menu == "🤖 AI Chatbot (Gemini)" and st.session_state.logged_in:
     if st.session_state.chat_history:
         for chat in st.session_state.chat_history:
             if chat["role"] == "user":
+                
                 st.markdown(
                     f"""<div style='background:#e8f5e9;border-radius:10px;
                     padding:10px 14px;margin:6px 0;border-left:4px solid #4caf50'>
